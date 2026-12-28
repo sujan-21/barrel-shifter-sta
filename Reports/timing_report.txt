@@ -1,0 +1,32 @@
+Startpoint: shamt[1] (input port clocked by VCLK)
+Endpoint: y[18] (output port clocked by VCLK)
+Path Group: VCLK
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock VCLK (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v shamt[1] (in)
+   0.19    1.19 ^ _182_/ZN (INV_X1)
+   0.12    1.31 v _184_/ZN (NOR2_X1)
+   0.14    1.45 ^ _291_/ZN (AOI222_X1)
+   0.06    1.51 v _300_/ZN (OAI222_X1)
+   0.12    1.63 ^ _301_/ZN (AOI222_X1)
+   0.02    1.65 v _376_/ZN (OAI22_X1)
+   0.00    1.65 v y[18] (out)
+           1.65   data arrival time
+
+  10.00   10.00   clock VCLK (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -1.65   data arrival time
+---------------------------------------------------------
+           7.35   slack (MET)
+
+
