@@ -12,8 +12,8 @@ link_design barrel_shift
 read_sdc ../Constraints/barrel_shift.sdc
 
 # Generate timing reports
-report_checks -path_delay max > ../Report/timing_report.txt
+report_checks -path_delay max > ../Reports/timing_report.txt
 
-report_worst_slack -max > ../Report/worst_slack.txt
+report_worst_slack -max > ../Reports/worst_slack.txt
 
-report_tns > ../Report/tns_report.txt
+report_tns > ../Reports/tns_report.txt
