@@ -1,8 +1,0 @@
-# Standard Cell Libraries
-
-This directory contains the standard-cell library dependency required for Static Timing Analysis.
-
-## Required Library
-- NangateOpenCellLibrary_typical.lib
-
-The library is not included in this repository. Obtain a compatible copy separately and place it in this directory before executing the STA script.
